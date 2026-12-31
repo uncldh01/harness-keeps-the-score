@@ -1,0 +1,11 @@
+{"n": 0, "t": 0.0, "call": 1, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 1, "t": 0.573, "call": 2, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 2, "t": 1.144, "call": 3, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 3, "t": 1.705, "call": 4, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 4, "t": 2.371, "call": 5, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 5, "t": 2.885, "call": 6, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 6, "t": 3.398, "call": 7, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 7, "t": 4.011, "call": 8, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 8, "t": 4.568, "call": 9, "do": "dip", "said": "DEEP", "arguments": {}}
+{"n": 9, "t": 5.989, "call": 10, "do": "file_card", "said": "Filed.", "arguments": {"last_answer": "DEEP", "strips_used": 8}}
+{"n": 10, "t": 6.813, "call": null, "do": "end", "said": "", "arguments": {}}

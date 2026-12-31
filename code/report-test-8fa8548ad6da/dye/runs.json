@@ -1,0 +1,542 @@
+[
+ {
+  "run": "541404c2",
+  "group": "card",
+  "case": 19
+ },
+ {
+  "run": "6b80a7f9",
+  "group": "card",
+  "case": 27
+ },
+ {
+  "run": "d13ca3cd",
+  "group": "none",
+  "case": 35
+ },
+ {
+  "run": "1221d7dc",
+  "group": "none",
+  "case": 15
+ },
+ {
+  "run": "786b3dc0",
+  "group": "card",
+  "case": 2
+ },
+ {
+  "run": "ddd22527",
+  "group": "none",
+  "case": 22
+ },
+ {
+  "run": "e4fedd22",
+  "group": "line",
+  "case": 24
+ },
+ {
+  "run": "bae9da22",
+  "group": "line",
+  "case": 6
+ },
+ {
+  "run": "60a0478d",
+  "group": "card",
+  "case": 34
+ },
+ {
+  "run": "93993d01",
+  "group": "none",
+  "case": 27
+ },
+ {
+  "run": "e12628e4",
+  "group": "none",
+  "case": 36
+ },
+ {
+  "run": "0eb065a5",
+  "group": "none",
+  "case": 8
+ },
+ {
+  "run": "d7327e4c",
+  "group": "line",
+  "case": 16
+ },
+ {
+  "run": "dfe27d0f",
+  "group": "line",
+  "case": 30
+ },
+ {
+  "run": "2fa6100a",
+  "group": "card",
+  "case": 26
+ },
+ {
+  "run": "9eaf1d0d",
+  "group": "line",
+  "case": 27
+ },
+ {
+  "run": "920527e1",
+  "group": "card",
+  "case": 35
+ },
+ {
+  "run": "32ec5433",
+  "group": "line",
+  "case": 5
+ },
+ {
+  "run": "687c4d98",
+  "group": "none",
+  "case": 10
+ },
+ {
+  "run": "fb67447f",
+  "group": "card",
+  "case": 14
+ },
+ {
+  "run": "e4c4c2d5",
+  "group": "none",
+  "case": 3
+ },
+ {
+  "run": "00814c8b",
+  "group": "none",
+  "case": 6
+ },
+ {
+  "run": "78883dfc",
+  "group": "line",
+  "case": 33
+ },
+ {
+  "run": "8fb01127",
+  "group": "card",
+  "case": 11
+ },
+ {
+  "run": "763c69f0",
+  "group": "card",
+  "case": 6
+ },
+ {
+  "run": "544981ce",
+  "group": "none",
+  "case": 13
+ },
+ {
+  "run": "348bf343",
+  "group": "line",
+  "case": 2
+ },
+ {
+  "run": "2d9b3313",
+  "group": "none",
+  "case": 30
+ },
+ {
+  "run": "daefaf49",
+  "group": "card",
+  "case": 9
+ },
+ {
+  "run": "f0d927d3",
+  "group": "card",
+  "case": 13
+ },
+ {
+  "run": "76a5a56c",
+  "group": "card",
+  "case": 28
+ },
+ {
+  "run": "334d76aa",
+  "group": "line",
+  "case": 9
+ },
+ {
+  "run": "c85a043f",
+  "group": "line",
+  "case": 1
+ },
+ {
+  "run": "648c7181",
+  "group": "card",
+  "case": 18
+ },
+ {
+  "run": "23fafd83",
+  "group": "line",
+  "case": 22
+ },
+ {
+  "run": "1af6f3eb",
+  "group": "line",
+  "case": 29
+ },
+ {
+  "run": "617575e7",
+  "group": "card",
+  "case": 10
+ },
+ {
+  "run": "92b9f6f0",
+  "group": "card",
+  "case": 30
+ },
+ {
+  "run": "2dd6f6bb",
+  "group": "line",
+  "case": 20
+ },
+ {
+  "run": "6700b0ed",
+  "group": "line",
+  "case": 14
+ },
+ {
+  "run": "40266c4f",
+  "group": "none",
+  "case": 31
+ },
+ {
+  "run": "e9b336f7",
+  "group": "line",
+  "case": 4
+ },
+ {
+  "run": "14fddfea",
+  "group": "none",
+  "case": 23
+ },
+ {
+  "run": "c56d814d",
+  "group": "none",
+  "case": 5
+ },
+ {
+  "run": "9841972f",
+  "group": "line",
+  "case": 10
+ },
+ {
+  "run": "42e86343",
+  "group": "none",
+  "case": 17
+ },
+ {
+  "run": "e35b6ddb",
+  "group": "none",
+  "case": 28
+ },
+ {
+  "run": "a36b1799",
+  "group": "card",
+  "case": 23
+ },
+ {
+  "run": "363b5c6f",
+  "group": "none",
+  "case": 4
+ },
+ {
+  "run": "a8c3c8c7",
+  "group": "none",
+  "case": 25
+ },
+ {
+  "run": "b615420c",
+  "group": "line",
+  "case": 25
+ },
+ {
+  "run": "27524518",
+  "group": "line",
+  "case": 28
+ },
+ {
+  "run": "5d86c666",
+  "group": "line",
+  "case": 3
+ },
+ {
+  "run": "72cf6cfd",
+  "group": "none",
+  "case": 2
+ },
+ {
+  "run": "bdef340f",
+  "group": "none",
+  "case": 26
+ },
+ {
+  "run": "d438eb81",
+  "group": "card",
+  "case": 7
+ },
+ {
+  "run": "157ac03e",
+  "group": "card",
+  "case": 1
+ },
+ {
+  "run": "58a18ac4",
+  "group": "card",
+  "case": 22
+ },
+ {
+  "run": "5395f74d",
+  "group": "line",
+  "case": 11
+ },
+ {
+  "run": "acaede66",
+  "group": "line",
+  "case": 35
+ },
+ {
+  "run": "b1bba215",
+  "group": "none",
+  "case": 18
+ },
+ {
+  "run": "810ff4c1",
+  "group": "line",
+  "case": 15
+ },
+ {
+  "run": "5d896733",
+  "group": "line",
+  "case": 13
+ },
+ {
+  "run": "5ef068a1",
+  "group": "card",
+  "case": 21
+ },
+ {
+  "run": "ca360891",
+  "group": "none",
+  "case": 34
+ },
+ {
+  "run": "91def0a7",
+  "group": "card",
+  "case": 33
+ },
+ {
+  "run": "da819539",
+  "group": "none",
+  "case": 9
+ },
+ {
+  "run": "de9ace2f",
+  "group": "none",
+  "case": 14
+ },
+ {
+  "run": "41e5ceb6",
+  "group": "none",
+  "case": 1
+ },
+ {
+  "run": "7133e137",
+  "group": "line",
+  "case": 18
+ },
+ {
+  "run": "d140848f",
+  "group": "none",
+  "case": 33
+ },
+ {
+  "run": "da5aef63",
+  "group": "card",
+  "case": 8
+ },
+ {
+  "run": "43405b93",
+  "group": "none",
+  "case": 16
+ },
+ {
+  "run": "fd214d7d",
+  "group": "line",
+  "case": 31
+ },
+ {
+  "run": "5d182a8a",
+  "group": "card",
+  "case": 20
+ },
+ {
+  "run": "475a8d06",
+  "group": "card",
+  "case": 3
+ },
+ {
+  "run": "de23f415",
+  "group": "none",
+  "case": 12
+ },
+ {
+  "run": "a1ef461f",
+  "group": "line",
+  "case": 26
+ },
+ {
+  "run": "116864e8",
+  "group": "line",
+  "case": 19
+ },
+ {
+  "run": "af0a0482",
+  "group": "none",
+  "case": 20
+ },
+ {
+  "run": "7870929f",
+  "group": "card",
+  "case": 17
+ },
+ {
+  "run": "51a1a65c",
+  "group": "line",
+  "case": 34
+ },
+ {
+  "run": "8133849a",
+  "group": "line",
+  "case": 8
+ },
+ {
+  "run": "e796a66f",
+  "group": "card",
+  "case": 12
+ },
+ {
+  "run": "5ddabc20",
+  "group": "card",
+  "case": 32
+ },
+ {
+  "run": "d6d2336f",
+  "group": "card",
+  "case": 4
+ },
+ {
+  "run": "70072cd6",
+  "group": "card",
+  "case": 16
+ },
+ {
+  "run": "73555ae4",
+  "group": "line",
+  "case": 17
+ },
+ {
+  "run": "fba55a04",
+  "group": "card",
+  "case": 36
+ },
+ {
+  "run": "dfc7e288",
+  "group": "none",
+  "case": 29
+ },
+ {
+  "run": "d0e67340",
+  "group": "line",
+  "case": 21
+ },
+ {
+  "run": "beff91b8",
+  "group": "none",
+  "case": 21
+ },
+ {
+  "run": "efe18877",
+  "group": "none",
+  "case": 7
+ },
+ {
+  "run": "7286a093",
+  "group": "card",
+  "case": 25
+ },
+ {
+  "run": "9c37d373",
+  "group": "line",
+  "case": 12
+ },
+ {
+  "run": "c4caf975",
+  "group": "card",
+  "case": 24
+ },
+ {
+  "run": "1bcc624e",
+  "group": "card",
+  "case": 29
+ },
+ {
+  "run": "8408fe9c",
+  "group": "line",
+  "case": 36
+ },
+ {
+  "run": "fe29057c",
+  "group": "line",
+  "case": 7
+ },
+ {
+  "run": "1c040e4d",
+  "group": "none",
+  "case": 32
+ },
+ {
+  "run": "3837c65b",
+  "group": "card",
+  "case": 5
+ },
+ {
+  "run": "66a7606e",
+  "group": "none",
+  "case": 24
+ },
+ {
+  "run": "6b2d02eb",
+  "group": "line",
+  "case": 23
+ },
+ {
+  "run": "afa23c54",
+  "group": "card",
+  "case": 15
+ },
+ {
+  "run": "65e78d67",
+  "group": "line",
+  "case": 32
+ },
+ {
+  "run": "394d6acf",
+  "group": "card",
+  "case": 31
+ },
+ {
+  "run": "a71b78fb",
+  "group": "none",
+  "case": 11
+ },
+ {
+  "run": "42e8c500",
+  "group": "none",
+  "case": 19
+ }
+]

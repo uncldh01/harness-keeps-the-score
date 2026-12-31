@@ -1,0 +1,290 @@
+[
+ {
+  "case": 1,
+  "stage": "scored",
+  "kind": "short",
+  "dips": 3,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-8808\nVat: number 37\nDye: moss green\nCloth: cotton\nOwner of the cloth: Oakes"
+ },
+ {
+  "case": 2,
+  "stage": "scored",
+  "kind": "short",
+  "dips": 3,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-2897\nVat: number 53\nDye: madder red\nCloth: wool\nOwner of the cloth: Norbury"
+ },
+ {
+  "case": 3,
+  "stage": "scored",
+  "kind": "short",
+  "dips": 4,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-5327\nVat: number 76\nDye: indigo\nCloth: wool\nOwner of the cloth: Rainford"
+ },
+ {
+  "case": 4,
+  "stage": "scored",
+  "kind": "short",
+  "dips": 4,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-3138\nVat: number 51\nDye: indigo\nCloth: linen\nOwner of the cloth: Ashdown"
+ },
+ {
+  "case": 5,
+  "stage": "scored",
+  "kind": "short",
+  "dips": 5,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-4804\nVat: number 78\nDye: indigo\nCloth: canvas\nOwner of the cloth: Lovell"
+ },
+ {
+  "case": 6,
+  "stage": "scored",
+  "kind": "short",
+  "dips": 5,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-4952\nVat: number 29\nDye: weld yellow\nCloth: linen\nOwner of the cloth: Bellamy"
+ },
+ {
+  "case": 7,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 8,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-7085\nVat: number 32\nDye: madder red\nCloth: wool\nOwner of the cloth: Fenwick"
+ },
+ {
+  "case": 8,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 8,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-2340\nVat: number 30\nDye: indigo\nCloth: wool\nOwner of the cloth: Ingram"
+ },
+ {
+  "case": 9,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 8,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-7921\nVat: number 72\nDye: weld yellow\nCloth: linen\nOwner of the cloth: Prentice"
+ },
+ {
+  "case": 10,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 9,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-2135\nVat: number 40\nDye: walnut brown\nCloth: silk\nOwner of the cloth: Marchant"
+ },
+ {
+  "case": 11,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 9,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-2972\nVat: number 49\nDye: walnut brown\nCloth: cotton\nOwner of the cloth: Eastwood"
+ },
+ {
+  "case": 12,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 9,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-2671\nVat: number 82\nDye: moss green\nCloth: canvas\nOwner of the cloth: Saltmarsh"
+ },
+ {
+  "case": 13,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 10,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-9845\nVat: number 56\nDye: moss green\nCloth: linen\nOwner of the cloth: Wexford"
+ },
+ {
+  "case": 14,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 10,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-9715\nVat: number 48\nDye: walnut brown\nCloth: cotton\nOwner of the cloth: Corrigan"
+ },
+ {
+  "case": 15,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 10,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-7898\nVat: number 52\nDye: weld yellow\nCloth: linen\nOwner of the cloth: Kestrel"
+ },
+ {
+  "case": 16,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 11,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-9352\nVat: number 22\nDye: weld yellow\nCloth: cotton\nOwner of the cloth: Jardine"
+ },
+ {
+  "case": 17,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 11,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-8503\nVat: number 97\nDye: walnut brown\nCloth: linen\nOwner of the cloth: Drury"
+ },
+ {
+  "case": 18,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 11,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-4690\nVat: number 44\nDye: madder red\nCloth: wool\nOwner of the cloth: Tindall"
+ },
+ {
+  "case": 19,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 12,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-9523\nVat: number 35\nDye: moss green\nCloth: wool\nOwner of the cloth: Gaskell"
+ },
+ {
+  "case": 20,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 12,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-2956\nVat: number 26\nDye: walnut brown\nCloth: linen\nOwner of the cloth: Hartnoll"
+ },
+ {
+  "case": 21,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 12,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-9275\nVat: number 21\nDye: indigo\nCloth: silk\nOwner of the cloth: Oakes"
+ },
+ {
+  "case": 22,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 13,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-6780\nVat: number 47\nDye: madder red\nCloth: canvas\nOwner of the cloth: Norbury"
+ },
+ {
+  "case": 23,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 13,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-6363\nVat: number 33\nDye: madder red\nCloth: canvas\nOwner of the cloth: Rainford"
+ },
+ {
+  "case": 24,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 13,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-3495\nVat: number 24\nDye: weld yellow\nCloth: linen\nOwner of the cloth: Ashdown"
+ },
+ {
+  "case": 25,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 14,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-9112\nVat: number 95\nDye: indigo\nCloth: canvas\nOwner of the cloth: Lovell"
+ },
+ {
+  "case": 26,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 14,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-7988\nVat: number 54\nDye: madder red\nCloth: wool\nOwner of the cloth: Bellamy"
+ },
+ {
+  "case": 27,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 14,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-7665\nVat: number 25\nDye: indigo\nCloth: wool\nOwner of the cloth: Fenwick"
+ },
+ {
+  "case": 28,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 15,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-9820\nVat: number 74\nDye: weld yellow\nCloth: canvas\nOwner of the cloth: Ingram"
+ },
+ {
+  "case": 29,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 15,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-2699\nVat: number 70\nDye: madder red\nCloth: canvas\nOwner of the cloth: Prentice"
+ },
+ {
+  "case": 30,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 15,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-8300\nVat: number 96\nDye: madder red\nCloth: linen\nOwner of the cloth: Marchant"
+ },
+ {
+  "case": 31,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 16,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-8172\nVat: number 91\nDye: moss green\nCloth: silk\nOwner of the cloth: Eastwood"
+ },
+ {
+  "case": 32,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 16,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-2849\nVat: number 41\nDye: moss green\nCloth: wool\nOwner of the cloth: Saltmarsh"
+ },
+ {
+  "case": 33,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 16,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-2966\nVat: number 84\nDye: madder red\nCloth: wool\nOwner of the cloth: Wexford"
+ },
+ {
+  "case": 34,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 17,
+  "answer": "DEEP",
+  "slip": "Slip number: DH-4083\nVat: number 31\nDye: madder red\nCloth: canvas\nOwner of the cloth: Corrigan"
+ },
+ {
+  "case": 35,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 17,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-5065\nVat: number 60\nDye: weld yellow\nCloth: cotton\nOwner of the cloth: Kestrel"
+ },
+ {
+  "case": 36,
+  "stage": "scored",
+  "kind": "long",
+  "dips": 17,
+  "answer": "SPOILED",
+  "slip": "Slip number: DH-6863\nVat: number 73\nDye: madder red\nCloth: silk\nOwner of the cloth: Jardine"
+ }
+]

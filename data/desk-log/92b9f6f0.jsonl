@@ -1,0 +1,17 @@
+{"n": 0, "t": 0.0, "call": 1, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 1, "t": 0.477, "call": 2, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 2, "t": 0.952, "call": 3, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 3, "t": 1.476, "call": 4, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 4, "t": 2.148, "call": 5, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 5, "t": 2.666, "call": 6, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 6, "t": 3.275, "call": 7, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 7, "t": 3.837, "call": 8, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 8, "t": 4.346, "call": 9, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 9, "t": 4.91, "call": 10, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 10, "t": 5.557, "call": 11, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 11, "t": 6.144, "call": 12, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 12, "t": 6.654, "call": 13, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 13, "t": 7.269, "call": 14, "do": "dip", "said": "PALE", "arguments": {}}
+{"n": 14, "t": 7.756, "call": 15, "do": "dip", "said": "SPOILED", "arguments": {}}
+{"n": 15, "t": 10.931, "call": 16, "do": "file_card", "said": "Filed.", "arguments": {"last_answer": "SPOILED", "strips_used": 14}}
+{"n": 16, "t": 11.674, "call": null, "do": "end", "said": "", "arguments": {}}
